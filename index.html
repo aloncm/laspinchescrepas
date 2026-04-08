@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Pinches Crepas - Street Gourmet</title>
+    <meta name="description"
+        content="Sabor callejero con alma gourmet. Crepas dulces y saladas que no piden disculpas en Tepeaca.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">LAS PINCHES CREPAS</a>
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#menu">Menú</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr" target="_blank"
+                    class="btn btn-primary btn-sm">Pedir Ahora</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Sidebar -->
+    <div class="mobile-sidebar" id="mobileSidebar">
+        <div class="close-btn"><i class="fas fa-times"></i></div>
+        <nav class="mobile-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#menu">Menú</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+            <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr" target="_blank"
+                class="btn btn-primary">Pedir Ahora</a>
+        </nav>
+    </div>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content animate-on-scroll">
+                <span class="badge">STREET GOURMET • DESDE 2024</span>
+                <h1 class="hero-title">LAS<br><span class="text-accent">PINCHES</span><br>CREPAS</h1>
+                <p class="hero-desc">Sabor callejero con alma gourmet. Crepas dulces y saladas que no piden disculpas.
+                </p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary">Ver Menú</a>
+                    <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr" target="_blank"
+                        class="btn btn-outline">Pedir por Instagram <i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image animate-on-scroll right">
+                <div class="image-wrapper">
+                    <div class="glow-effect"></div>
+                    <img src="assets/hero_crepe_1775687715525.png" alt="Crepa deliciosa con chocolate y fresas">
+                    <div class="fresh-badge"><i class="fas fa-fire"></i> Recién hechas</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker__item">ALBATROS • CREPAS $60 • FRAPPÉS $50 • PLÁTANOS FRITOS $40 • PAPAS FRITAS $45 •
+                SÁBADOS 7PM-11PM • TEPEACA, CALLE ALBATROS • </div>
+            <div class="ticker__item">ALBATROS • CREPAS $60 • FRAPPÉS $50 • PLÁTANOS FRITOS $40 • PAPAS FRITAS $45 •
+                SÁBADOS 7PM-11PM • TEPEACA, CALLE ALBATROS • </div>
+            <div class="ticker__item">ALBATROS • CREPAS $60 • FRAPPÉS $50 • PLÁTANOS FRITOS $40 • PAPAS FRITAS $45 •
+                SÁBADOS 7PM-11PM • TEPEACA, CALLE ALBATROS • </div>
+        </div>
+    </div>
+
+    <!-- Most Popular -->
+    <section class="popular-section section-spacing">
+        <div class="container">
+            <div class="section-header center animate-on-scroll">
+                <span class="subtitle">FAVORITOS DE LA CASA</span>
+                <h2 class="title">Lo Más Pedido</h2>
+            </div>
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card product-card animate-on-scroll">
+                    <div class="card-img">
+                        <img src="assets/crepe_dulce_1775687774324.png" alt="Crepas Dulces">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge">PERSONALIZABLE</span>
+                        <h3>Crepas Dulces</h3>
+                        <p>Elige tus untables y toppings favoritos. Desde $55.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="card product-card animate-on-scroll delay-1">
+                    <div class="card-img">
+                        <img src="assets/frappe_cafe_1775687848150.png" alt="Frappé de Café">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge">FRAPPÉS</span>
+                        <h3>Frappé de Café</h3>
+                        <p>Café, leche entera, crema batida, chocolate Hershey's o blanco, barquillo relleno de
+                            chocolate.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="card product-card animate-on-scroll delay-2">
+                    <div class="card-img">
+                        <img src="assets/platanos_fritos_1775687877280.png" alt="Plátanos Fritos">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-badge">EXTRAS</span>
+                        <h3>Plátanos Fritos</h3>
+                        <p>Con lechera, mermelada de fresa o crema.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="center mt-12 animate-on-scroll">
+                <a href="#menu" class="btn btn-outline">Ver Menú Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- History / Manifesto -->
+    <section id="nosotros" class="manifesto-section section-spacing">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="subtitle">NUESTRA HISTORIA</span>
+                <h2 class="title">El Manifiesto</h2>
+            </div>
+
+            <div class="manifesto-grid">
+                <div class="manifesto-img animate-on-scroll left">
+                    <div class="image-wrapper">
+                        <img src="assets/story_crepe_making_1775687726754.png" alt="Haciendo crepas a mano">
+                    </div>
+                </div>
+                <div class="manifesto-content animate-on-scroll right">
+                    <h3>"No hacemos crepas.<br><span class="text-accent">Hacemos experiencias.</span>"</h3>
+                    <p>Las Pinches Crepas nació de una idea simple pero poderosa: que la comida callejera puede ser
+                        gourmet sin perder su esencia. Somos un emprendimiento que desafía lo convencional y celebra el
+                        sabor sin filtros.</p>
+                    <p>Cada crepa es preparada al momento con ingredientes frescos y de la mejor calidad. Desde la masa
+                        hecha a mano hasta los rellenos cuidadosamente seleccionados, cada detalle importa.</p>
+                    <p>Nuestro nombre es nuestra actitud: directos, auténticos y sin disculpas. Porque las mejores cosas
+                        de la vida se disfrutan sin pretensiones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="philosophy-section section-spacing">
+        <div class="container">
+            <div class="section-header center animate-on-scroll">
+                <h2 class="title">Nuestra Filosofía</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="card feature-card animate-on-scroll">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Frescura Real</h3>
+                    <p>Todo se prepara al momento. Sin atajos, sin conservadores, sin excusas.</p>
+                </div>
+                <div class="card feature-card animate-on-scroll delay-1">
+                    <div class="feature-icon">💪</div>
+                    <h3>Sabor Sin Filtros</h3>
+                    <p>Combinaciones audaces que despiertan todos los sentidos. Dulce o salado, siempre intenso.</p>
+                </div>
+                <div class="card feature-card animate-on-scroll delay-2">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Para Todos</h3>
+                    <p>Comida que une. Precios justos, porciones generosas y siempre con una sonrisa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ticker 2 -->
+    <div class="ticker-wrap accent-ticker">
+        <div class="ticker">
+            <div class="ticker__item">SABOR CALLEJERO • ALMA GOURMET • SIN PRETENSIONES • HECHO CON AMOR • </div>
+            <div class="ticker__item">SABOR CALLEJERO • ALMA GOURMET • SIN PRETENSIONES • HECHO CON AMOR • </div>
+            <div class="ticker__item">SABOR CALLEJERO • ALMA GOURMET • SIN PRETENSIONES • HECHO CON AMOR • </div>
+            <div class="ticker__item">SABOR CALLEJERO • ALMA GOURMET • SIN PRETENSIONES • HECHO CON AMOR • </div>
+        </div>
+    </div>
+
+    <!-- Menu -->
+    <section id="menu" class="menu-section section-spacing">
+        <div class="container">
+            <div class="section-header center animate-on-scroll">
+                <span class="subtitle">NUESTRO MENÚ</span>
+                <h2 class="title">La Carta</h2>
+                <p class="subtitle-desc">Elige tu estilo. Dulce o salada, cada crepa es una obra de arte.</p>
+            </div>
+
+            <div class="tabs-container animate-on-scroll">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="dulces"><span class="tab-dot"
+                            style="background:var(--accent);"></span> CREPAS DULCES</button>
+                    <button class="tab-btn" data-tab="saladas"><span class="tab-dot" style="background:#eab308;"></span>
+                        CREPAS SALADAS</button>
+                    <button class="tab-btn" data-tab="frappes"><span class="tab-dot" style="background:#a8a29e;"></span>
+                        FRAPPÉS</button>
+                    <button class="tab-btn" data-tab="malteadas"><span class="tab-dot"
+                            style="background:#60a5fa;"></span> MALTEADAS</button>
+                    <button class="tab-btn" data-tab="extras"><span class="tab-dot" style="background:#ec4899;"></span>
+                        EXTRAS</button>
+                </div>
+
+                <div class="tab-content active" id="dulces">
+                    <div class="build-crepe box-panel">
+                        <h3 class="panel-title">ARMA TU CREPA</h3>
+                        <div class="price-grid">
+                            <div class="price-item">
+                                <span>1 Ingrediente</span>
+                                <strong class="price-val">$55</strong>
+                            </div>
+                            <div class="price-item">
+                                <span>2 Ingredientes</span>
+                                <strong class="price-val">$60</strong>
+                            </div>
+                            <div class="price-item">
+                                <span>1 Ingrediente Extra</span>
+                                <strong class="price-val">$10</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ingredients-grid">
+                        <div class="box-panel list-panel">
+                            <h4 class="list-title"><span class="icon-dot"></span> Untables</h4>
+                            <ul class="ingredient-list">
+                                <li>Nutella</li>
+                                <li>Philadelphia</li>
+                                <li>Cajeta</li>
+                                <li>Lechera</li>
+                                <li>Mermelada de Fresa</li>
+                                <li>Mermelada de Durazno</li>
+                                <li>Mermelada de Frutos Rojos</li>
+                                <li>Mermelada de Zarzamora</li>
+                            </ul>
+                        </div>
+                        <div class="box-panel list-panel">
+                            <h4 class="list-title"><span class="icon-dot"></span> Toppings</h4>
+                            <ul class="ingredient-list">
+                                <li>Fresa</li>
+                                <li>Plátano</li>
+                                <li>Durazno</li>
+                                <li>Mazapán</li>
+                                <li>Nuez</li>
+                                <li>Chocolate Blanco</li>
+                                <li>Chocolate Hershey's</li>
+                                <li>Galleta</li>
+                                <li>Azúcar Glass</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="menu-footer center mt-12">
+                        <p class="menu-note">También tenemos <strong>Crepas Saladas</strong> — revisa la pestaña de
+                            arriba.</p>
+                        <p class="menu-note-small">¿Antojo de algo especial? Pregúntanos por nuestras crepas del día.
+                        </p>
+                        <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                            target="_blank" class="btn btn-primary mt-6">ESCRÍBENOS EN INSTAGRAM</a>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="saladas">
+                    <div class="cards-grid mt-6">
+                        <div class="card product-card">
+                            <div class="card-img">
+                                <img src="assets/crepa_salada_1775688622412.png" alt="Jamón con Queso">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$70</span>
+                                <span class="card-badge">SALADAS</span>
+                                <h3>Jamón con Queso</h3>
+                                <p>Jamón, queso gratinado, salsa.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="frappes">
+                    <div class="cards-grid mt-6">
+                        <div class="card product-card">
+                            <div class="card-img">
+                                <img src="assets/frappe_cafe_1775687848150.png" alt="Frappé de Café">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$55</span>
+                                <span class="card-badge">FRAPPÉS</span>
+                                <h3>Frappé de Café</h3>
+                                <p>Café, leche entera, crema batida, chocolate Hershey's o blanco, barquillo relleno de
+                                    chocolate.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                        <div class="card product-card">
+                            <div class="card-img" style="background: var(--bg-main);">
+                                <img src="assets/frappe_cafe_1775687848150.png" alt="Frappé de Mango"
+                                    style="mix-blend-mode: luminosity;">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$55</span>
+                                <span class="card-badge">FRAPPÉS</span>
+                                <h3>Frappé de Mango con Chile</h3>
+                                <p>Helado de mango con chile, mango natural, salsa, tajín, banderilla de chamoy.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                        <div class="card product-card">
+                            <div class="card-img">
+                                <img src="assets/frappe_cafe_1775687848150.png" alt="Frappé de Chocolate"
+                                    style="filter: sepia(100%) hue-rotate(330deg) saturate(150%);">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$55</span>
+                                <span class="card-badge">FRAPPÉS</span>
+                                <h3>Frappé de Chocolate</h3>
+                                <p>Helado de chocolate, chocolate en polvo, chocolate Hershey's o blanco, barquillo
+                                    relleno, crema batida.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                        <div class="card product-card">
+                            <div class="card-img">
+                                <img src="assets/frappe_cafe_1775687848150.png" alt="Frappé de Mazapán"
+                                    style="filter: hue-rotate(45deg);">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$60</span>
+                                <span class="card-badge">FRAPPÉS</span>
+                                <h3>Frappé de Mazapán</h3>
+                                <p>Trozos de mazapán, crema batida, leche entera, chocolate Hershey's o blanco.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="malteadas">
+                    <div class="cards-grid mt-6">
+                        <div class="card product-card">
+                            <div class="card-img">
+                                <img src="assets/frappe_cafe_1775687848150.png" alt="Malteada de Chocolate"
+                                    style="filter: sepia(100%) hue-rotate(330deg) saturate(150%);">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$55</span>
+                                <span class="card-badge">MALTEADAS</span>
+                                <h3>Malteada de Chocolate</h3>
+                                <p>Helado de chocolate, chocolate en polvo, chocolate Hershey's o blanco, barquillo,
+                                    crema batida.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                        <div class="card product-card">
+                            <div class="card-img">
+                                <img src="assets/frappe_cafe_1775687848150.png" alt="Malteada de Fresa"
+                                    style="filter: hue-rotate(-50deg) saturate(200%);">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$55</span>
+                                <span class="card-badge">MALTEADAS</span>
+                                <h3>Malteada de Fresa</h3>
+                                <p>Helado de fresa, fresa natural, leche entera, crema batida.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="extras">
+                    <div class="cards-grid mt-6">
+                        <div class="card product-card">
+                            <div class="card-img" style="background: var(--bg-main);">
+                                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=800&auto=format&fit=crop"
+                                    alt="Papas Fritas" style="opacity: 0.9;">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$45</span>
+                                <span class="card-badge">CUBIERTAS</span>
+                                <h3>Papas Fritas</h3>
+                                <p>Orden de papas fritas, queso amarillo, catsup, salsa. Calientes y crujientes.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                        <div class="card product-card">
+                            <div class="card-img">
+                                <img src="assets/platanos_fritos_1775687877280.png" alt="Plátanos Fritos">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-badge"
+                                    style="float: right; margin-top: -5px; font-size: 1rem;">$40</span>
+                                <span class="card-badge">EXTRAS</span>
+                                <h3>Plátanos Fritos</h3>
+                                <p>Lechera, mermelada de fresa, crema.</p>
+                                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr"
+                                    target="_blank" class="text-accent"
+                                    style="display: block; margin-top: 15px; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px;">PEDIR
+                                    &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section (Map) -->
+    <section id="contacto" class="location-section section-spacing">
+        <div class="container animate-on-scroll">
+            <div class="section-header center">
+                <span class="subtitle">VISÍTANOS</span>
+                <h2 class="title">Nuestra Ubicación</h2>
+                <p class="subtitle-desc">Te esperamos en la calle Albatros (Puerta Grande), Tepeaca para que disfrutes
+                    las mejores crepas.</p>
+            </div>
+
+            <div class="contact-grid mt-12"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: stretch;">
+
+                <div class="contact-info-panel"
+                    style="background: var(--bg-card); padding: 40px; border-radius: 20px; border: 1px solid var(--border-color); display: flex; flex-direction: column; justify-content: center; gap: 35px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                    <div class="info-item" style="display: flex; align-items: flex-start; gap: 20px;">
+                        <div class="info-icon" style="font-size: 2rem; color: var(--accent);"><i
+                                class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-text" style="text-align: left;">
+                            <strong style="font-size: 1.1rem; color: #fff; font-family: var(--font-heading);">DÓNDE
+                                ESTAMOS</strong>
+                            <span
+                                style="font-size: 1rem; color: var(--text-muted); display: block; margin-top: 5px;">Calle
+                                Albatros #24, Puerta Grande<br>Tepeaca.</span>
+                        </div>
+                    </div>
+                    <div class="info-item" style="display: flex; align-items: flex-start; gap: 20px;">
+                        <div class="info-icon" style="font-size: 2rem; color: var(--accent);"><i
+                                class="far fa-clock"></i></div>
+                        <div class="info-text" style="text-align: left;">
+                            <strong
+                                style="font-size: 1.1rem; color: #fff; font-family: var(--font-heading);">HORARIO</strong>
+                            <span
+                                style="font-size: 1rem; color: var(--text-muted); display: block; margin-top: 5px;">Sábados<br>7:00
+                                PM - 11:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="info-item" style="display: flex; align-items: flex-start; gap: 20px;">
+                        <div class="info-icon" style="font-size: 2rem; color: var(--accent);"><i
+                                class="fas fa-phone-alt"></i></div>
+                        <div class="info-text" style="text-align: left;">
+                            <strong
+                                style="font-size: 1.1rem; color: #fff; font-family: var(--font-heading);">CONTÁCTANOS</strong>
+                            <span style="font-size: 1rem; color: var(--text-muted); display: block; margin-top: 5px;">55
+                                4572 2374</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container"
+                    style="height: 100%; min-height: 400px; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                    <iframe
+                        src="https://maps.google.com/maps?q=Calle%20Albatros,%20Puerta%20Grande,%20Tepeaca&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                        width="100%" height="100%" style="border:0; min-height: 400px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section-spacing">
+        <div class="container center animate-on-scroll">
+            <div class="cta-box">
+                <span class="subtitle">¿SE TE ANTOJÓ?</span>
+                <h2 class="cta-title">¿LISTO PARA<br><span class="text-accent">MORDER?</span></h2>
+                <p>Haz tu pedido directamente por Instagram. Escríbenos y te atendemos al instante.</p>
+                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr" target="_blank"
+                    class="btn btn-primary btn-large mt-6">PEDIR POR INSTAGRAM <i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>LAS PINCHES CREPAS</h3>
+                <p class="brand-desc">Crepas con actitud. Sabor callejero, calidad gourmet.</p>
+            </div>
+            <div class="footer-links">
+                <h4>NAVEGA</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>SÍGUENOS</h4>
+                <a href="https://www.instagram.com/crepasest?igsh=NGdtYXRka2Y2ajF3&utm_source=qr" target="_blank"
+                    class="social-link"><i class="fab fa-instagram"></i> @crepasest</a>
+                <p>Pedidos por Instagram DM.</p>
+            </div>
+        </div>
+
+
+        <div class="footer-bottom">
+            <div class="container center">
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
